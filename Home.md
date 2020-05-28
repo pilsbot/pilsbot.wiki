@@ -7,7 +7,7 @@ Current Workflow is as follows:
 - [x] Scrap Hoverboard off Ebay 
 - [x] Scrap used hand-cart
 - [x] Somehow glue them together
-- [] Find some high-level computing stuff and sensors
-- [] Enable communication between motor and high-level
-- [] Autonomous world domination
+- [ ] Find some high-level computing stuff and sensors
+- [ ] Enable communication between motor and high-level
+- [ ] Autonomous world domination
 
