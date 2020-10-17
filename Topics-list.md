@@ -21,3 +21,4 @@
 | /app/cmd/lighting/indicator/headlight | std_msgs::Bool    | user set headlights on/off              |
 | /app/cmd/control_mode                 | std_msgs::String  | {'two_joysticks', 'one_joystick', 'automatic'} |
 |                                       | std_msgs::String  | actual controle mode of the pilsbot {'two_joysticks', 'one_joystick', 'automatic'} |
+|                                       |                   | camera stream (if possible with apriltag detection) |
