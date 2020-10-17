@@ -12,8 +12,7 @@
 |                                       | std_msgs::Float32 | actual sound value of the Pilsbot audio        |
 | /app/driver                           | std_msgs::String  | Name of the current pilsbot-driver             |
 | /app/cmd/sound_value                  | std_msgs::Float32 | user sound value to set for the audio          |
-| /app/cmd/joystick/left                | std_msgs::Float32 | values of the left joystick                    |
-| /app/cmd/joystick/right               | std_msgs::Float32 | values of the right joystick                   |
+| /app/cmd/joystick                     | std_msgs::Joy     | values of the left and right joystick axis     |
 | /app/cmd/turn_off                     | std_msgs::Bool    | true if user wants to manualy turn off system  |
 | /app/cmd/lighting/indicator/left      | std_msgs::Bool    | user set lighting indicator left           |
 | /app/cmd/lighting/indicator/right     | std_msgs::Bool    | user set lighting indicator right          |
