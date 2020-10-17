@@ -15,5 +15,9 @@
 | /app/cmd/joystick/left      | std_msgs::Float32 | values of the left joystick                    |
 | /app/cmd/joystick/right     | std_msgs::Float32 | values of the right joystick                   |
 | /app/cmd/turn_off           | std_msgs::Bool    | true if user wants to manualy turn off system  |
+| /app/cmd/lighting/indicator/left   | std_msgs::Bool | user set lighting indicator left           |
+| /app/cmd/lighting/indicator/right  | std_msgs::Bool | user set lighting indicator right          |
+| /app/cmd/lighting/indicator/party  | std_msgs::Bool | user set party lighting on/off              |
+| /app/cmd/lighting/indicator/headlight  | std_msgs::Bool | user set headlights on/off              |
 | /app/cmd/control_mode       | std_msgs::String  | {'two_joysticks', 'one_joystick', 'automatic'} |
 | ????/control_mode           | std_msgs::String  | actual controle mode of the pilsbot {'two_joysticks', 'one_joystick', 'automatic'} |
