@@ -7,8 +7,12 @@ Windows (following [this](http://wiki.ros.org/Installation/Windows) or [this](ht
 ```
 4. [...] do the rest in this tutorial for ROS2 (and change noetic to foxy whereever you find it)
 
-5. `cd somewhere && mkdir -p pilsbot_ws/src`
-6. `git clone all_important_repos`
+5. `cd somewhere && git clone github.com/pilsbot/workspace pilsbot_ws`
+6. `cd pilsbot_ws && git clone all_important_repos`
+  - or: `pip install -U vcstool` under PS with admin-privileges
+  - `cd src && vcs import --file ../rosinstall`
 7. `colcon build`
-8. `source install/setup.bat`
-9. `ros2 launch jetsopn_camera jetson_camera_launch.py`
+8. `call install/setup.bat`
+  - perhaps do another build, if errors were thrown...
+9. `ros2 launch pilsbot_simulation pilsbot.launch.py`
+10. Find out how to install Gazebo on Windows
