@@ -9,10 +9,10 @@ Windows (following [this](http://wiki.ros.org/Installation/Windows) or [this](ht
 
 5. `cd somewhere && git clone github.com/pilsbot/workspace pilsbot_ws`
 6. `cd pilsbot_ws && git clone all_important_repos`
-  - or: `pip install -U vcstool` under PS with admin-privileges
-  - `cd src && vcs import --file ../rosinstall`
+   - or: `pip install -U vcstool` under PS with admin-privileges
+   - `cd src && vcs import --file ../rosinstall`
 7. `colcon build`
 8. `call install/setup.bat`
-  - perhaps do another build, if errors were thrown...
+   - perhaps do another build, if errors were thrown...
 9. `ros2 launch pilsbot_simulation pilsbot.launch.py`
 10. Find out how to install Gazebo on Windows
