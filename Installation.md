@@ -7,12 +7,14 @@ Windows (following [this](http://wiki.ros.org/Installation/Windows) or [this](ht
 ```
 4. [...] do the rest in this tutorial for ROS2 (and change noetic to foxy whereever you find it)
 
+From there, it is the same as the ubuntu way:
+
 5. `cd somewhere && git clone github.com/pilsbot/workspace pilsbot_ws`
 6. `cd pilsbot_ws && git clone all_important_repos`
    - or: `pip install -U vcstool` under PS with admin-privileges
-   - `cd src && vcs import --file ../rosinstall`
-7. `colcon build`
-8. `call install/setup.bat`
-   - perhaps do another build, if errors were thrown...
-9. `ros2 launch pilsbot_simulation pilsbot.launch.py`
-10. Find out how to install Gazebo on Windows
+   - `pilsbot update`
+6. source your ros setup.sh
+6. `. env.sh`
+7. `pilsbot build`
+8. perhaps do another build, if errors were thrown...
+9. `pilsbot launch pilsbot_simulation pilsbot.launch.py`
