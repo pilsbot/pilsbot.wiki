@@ -10,7 +10,11 @@
 |                                       | std_msgs::Float32  | Percentage of the battery                      |
 |                                       | std_msgs::Float32  | Current velocity of the Pilsbot                |
 |                                       | std_msgs::Float32  | Actual sound value of the Pilsbot audio        |
-| /pilsbot_velocity_controller/cmd_vel  | AckermannMsgs::AckermannDriveStamped | Speed and steering angle control (steering_angle_velocity determines the amount of the active steering component)
+| /pilsbot_velocity_controller/cmd_vel  | AckermannMsgs::AckermannDriveStamped | Speed and steering angle control (steering_angle_velocity determines the amount of the active steering component) |
+| /head_mcu/steering_angle_raw          | std_msgs::Float32  | Raw value of ADC measured steering angle       |
+| /head_mcu/endstop_l                   | std_msgs::Bool     | True if endstop left is triggered              |
+| /head_mcu/endstop_r                   | std_msgs::Bool     | True if endstop right is triggered             |
+| /steering_angle_normalized            | std_msgs::Float32  | Normalized steering angle (Rad)                |
 | /app/driver                           | std_msgs::String   | Name of the current pilsbot-driver             |
 | /app/cmd/sound_value                  | std_msgs::Float32  | User sound value to set for the audio          |
 |                                       | std_msgs::Float32  | Actual audio sound value                       |
